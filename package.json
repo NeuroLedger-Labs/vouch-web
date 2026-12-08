@@ -1,0 +1,9 @@
+{
+  "name": "vouch-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "Apache-2.0",
+  "description": "Vouch dashboard: zero-build, zero-dependency static app for vouch-api.",
+  "scripts": { "serve": "node serve.mjs", "test": "node --test test/*.test.js" }
+}
